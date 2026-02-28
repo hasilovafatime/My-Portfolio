@@ -1,0 +1,88 @@
+@media(max-width:768px){
+   header{
+    .boxall{
+        width: 60%;
+       display: flex;
+       gap:200px;
+        .box{
+            ul{
+                display: none;
+            }
+        }
+        .text{
+display: none;
+        }
+
+        .drop{
+            display: block;
+            padding-top: 20px;
+            button{
+            background: linear-gradient(to right, #9b90aa 0%, #66489e 100%);
+i{
+    color:rgb(243,246,250);
+
+}
+            }
+        }
+        .boxbutton{
+            display: none;
+        }
+    }
+   }
+
+   main{
+    section{
+ .hero{
+display: flex;
+flex-direction: column;
+padding-top: 100px;
+height: 150vh;
+.cvfatime{
+    position: static;
+}
+.boxtext2{
+    position: static;
+}
+    }
+    }
+   
+    .section1{
+        min-height: 145vh;
+    }
+
+    .section2{
+        .container{
+            width: 100%;
+            margin-left: 30px;
+            .textrow{
+                p{
+                    width: 500px;
+                }
+            }
+        }
+    }
+    .section4{
+        height: 150vh; width: 100%;
+        .row{
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            justify-content: center;
+            .card{
+                img{
+                    width: 100%;
+                }
+            }
+        }
+
+}
+.section3{
+    .container-fluid{
+        display: flex;
+        flex-direction: column;
+        min-height: 170vh;
+    }
+}
+
+    }
+   }
