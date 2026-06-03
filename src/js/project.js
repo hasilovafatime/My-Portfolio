@@ -8,25 +8,25 @@ import violet from "../assets/img/synory.png";
     title: "E-Commerce Website",
     description: "Design & Development",
     imgUrl: foot, 
-    link: "shoes-three-mu.vercel.app"
+    link: "https://shoes-three-mu.vercel.app"
   },
   {
     title: "Business Startup",
     description: "Design & Development",
     imgUrl: git,
-    link: "github-finder-flax-one.vercel.app"
+    link: "https://github-finder-flax-one.vercel.app"
   },
   {
     title: "Business Startup",
     description: "Design & Development",
     imgUrl:comforty ,
-    link: "comforty-sand.vercel.app"
+    link: "https://comforty-sand.vercel.app"
   },
    {
     title: "Business Startup",
     description: "Design & Development",
     imgUrl:violet,
-    link: "synory-pearl.vercel.app"
+    link: "https://synory-pearl.vercel.app"
   },
    
    
