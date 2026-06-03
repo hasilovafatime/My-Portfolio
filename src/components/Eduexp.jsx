@@ -9,8 +9,12 @@ const Eduexp = () => {
 
   useEffect(() => {
     axios
-      .get("https://mocki.io/v1/3b156a17-5137-41ed-a2f8-acc59098444e")
-      .then((res) => setData(res.data));
+      .get("https://api.jsonbin.io/v3/b/6a1f1f5cf5f4af5e29ae9e3d",{
+         headers: {
+                "X-Master-Key": "$2a$10$IS9ugWauRHEC9I4S.ZMvOevq..cCVnLdOfDYRL3zuDF.KgtAWIGr2"
+            }
+      })
+      .then((res) => setData(res.data.record));
   }, []);
 
   return (
@@ -20,14 +24,14 @@ const Eduexp = () => {
           <div className="row ">
             
             <div className="col-12 col-md-6">
-              <div className="d-flex align-items-center mb-4">
+              <div className="d-flex align-items-center mb-4" data-aos="fade-right">
                 <img src="https://cdn-icons-png.flaticon.com/128/10645/10645776.png" width="40" className="me-2"/>
                 <h2 className="fw-bold m-0">My Experience</h2>
               </div>
               
               <div className="timeline-wrapper">
-                {data.experience.map((item, index) => (
-                  <div className="timeline-item" key={index}>
+                {data?.experience?.map((item, index) => (
+                  <div className="timeline-item" key={index} data-aos="fade-down">
                     <div className="timeline-dot"></div>
                     <div className="card shadow-sm border-0">
                       <div className="card-body">
@@ -43,14 +47,14 @@ const Eduexp = () => {
 
             
             <div className="col-12 col-md-6">
-              <div className="d-flex align-items-center mb-4">
+              <div className="d-flex align-items-center mb-4" data-aos="fade-left">
                 <img src="https://cdn-icons-png.flaticon.com/128/4344/4344907.png" width="40" className="me-2"/>
                 <h2 className="fw-bold m-0">My Education</h2>
               </div>
               
               <div className="timeline-wrapper">
                 {data.education.map((item, index) => (
-                  <div className="timeline-item" key={index}>
+                  <div className="timeline-item" key={index} data-aos="fade-down">
                     <div className="timeline-dot"></div>
                     <div className="card shadow-sm border-0">
                       <div className="card-body">
